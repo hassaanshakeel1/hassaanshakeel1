@@ -1,31 +1,33 @@
-![Hassaan Shakeel. I investigate what attackers and AI agents leave behind.](banner.png)
+![Hassaan Shakeel, Cyber Security student: digital forensics, network security, malware triage, AI security](banner.png)
 
-**Cyber Security student** (BS Cyber Security, Air University, Multan Campus, Pakistan). Open to internships and junior roles in **DFIR, SOC and AI security**.
+I am a **Cyber Security student** (BS Cyber Security, Air University, Multan Campus, Pakistan). I investigate security incidents and build my own tools to understand how attacks and defences work.
 
-## AgentTrace: forensics for compromised AI agents
+**Open to internships and junior roles in DFIR, SOC and security engineering.**
 
-A hacked AI agent can give a false account of what it did. [AgentTrace](https://github.com/hassaanshakeel1/AgentTrace) checks that account against Windows logs, files and RAM, offline and without changing the evidence. I led the 3-person team and developed the tool, with Ahmad Ali (attacks) and Umm e Aiman (agent setup and lab).
+## What I work with
 
-<a href="https://github.com/hassaanshakeel1/AgentTrace"><img width="760" alt="AgentTrace case overview with sample data" src="https://raw.githubusercontent.com/hassaanshakeel1/AgentTrace/main/docs/images/case-overview.jpg"></a>
+| Area | Skills |
+|---|---|
+| **Digital forensics** | Windows event logs, registry, memory analysis with Volatility 3, timelines, evidence hashing |
+| **Detection** | Detection rules, MITRE ATT&CK and ATLAS, static file triage |
+| **Network security** | Packet capture with Scapy, traffic alerts, TCP port scanning |
+| **AI security** | Prompt injection, OWASP Top 10 for LLMs |
+| **Development** | Python, C++, pytest, GitHub Actions |
 
-- **Tests the agent's claims.** In the synthetic sample case, the agent logged `whoami /all`, but Windows recorded no such process. Verdict: DISPROVED.
-- **Recovers traces from real memory.** From the RAM of one attacked lab computer, it recovered entries of the test agent's own attack log and fully matched 3 of 5 known attacks. Checking claims also needs disk evidence, which this case did not have.
-- **Measured, with its limits published.** 956 automated tests passed. On two public prompt datasets, the text rules raised no false alarms but found only 13 of 60 and 99 of 139 attacks (rules 2.4). [Accuracy report](https://github.com/hassaanshakeel1/AgentTrace/blob/main/docs/ACCURACY_REPORT.md).
-
-## Other projects
-
-- [PacketSentinel](https://github.com/hassaanshakeel1/Packet-Sentinel-Network-Sniffer): Windows packet sniffer with simple alerts for SYN and ICMP spikes (Python, Scapy)
-- [Cyber-Watchdog](https://github.com/hassaanshakeel1/cyber-watchdog-omega): static file triage with entropy, indicators and an HTML report (C++, with Ahmad Ali)
-- [Aegis Vault Pro](https://github.com/hassaanshakeel1/Aegis-Vault-Pro): offline password manager with an encrypted vault (Python)
-
-## Skills
-
-| Investigate | Detect | Build |
-|---|---|---|
-| Windows event logs, registry, RAM analysis with Volatility 3, timelines, evidence hashing | Detection rules, MITRE ATT&CK and ATLAS, prompt injection, OWASP Top 10 for LLMs | Python, C++, pytest, GitHub Actions |
-
-## Experience and contact
+## Experience
 
 - **Digital forensics internship**, NCCIA Multan
-- **CTF Team Director**, Air University: organised 2 CTF events. I also play with team RootX.
-- **Contact:** [linkedin.com/in/hyehassaan](https://www.linkedin.com/in/hyehassaan)
+- **CTF Team Director**, Air University: organised 2 CTF events
+- **CTF player**, team RootX
+
+## Projects
+
+- **[PacketSentinel](https://github.com/hassaanshakeel1/Packet-Sentinel-Network-Sniffer)**: network packet sniffer with alerts for SYN and ICMP spikes (Python)
+- **[Cyber-Watchdog](https://github.com/hassaanshakeel1/cyber-watchdog-omega)**: static file triage with an HTML report (C++, with Ahmad Ali)
+- **[AgentTrace](https://github.com/hassaanshakeel1/AgentTrace)**: forensics for hacked AI agents (Python, with Ahmad Ali and Umm e Aiman)
+- **[Aegis Vault Pro](https://github.com/hassaanshakeel1/Aegis-Vault-Pro)**: offline password manager with an encrypted vault (Python)
+- **[NetHawk](https://github.com/hassaanshakeel1/NetHawk-Enterprise)**: multi-threaded port scanner with CSV export (Python)
+
+## Contact
+
+[linkedin.com/in/hyehassaan](https://www.linkedin.com/in/hyehassaan)
